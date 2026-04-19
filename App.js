@@ -8,10 +8,10 @@ const Stack = createStackNavigator();
 
 const quizData = [
   {
-    prompt: "What animal is not kept as a house pet?",
+    prompt: "What animal is not a house pet?",
     type: "multiple-choice",
-    choices: ["Giraffe", "Cat", "Dog", "Rabbit"],
-    correct: 0, 
+    choices: ["Cat", "Dog", "Cheetah", "Hamster"],
+    correct: 2,  
   },
   {
     prompt: "How many years is in a century?",
